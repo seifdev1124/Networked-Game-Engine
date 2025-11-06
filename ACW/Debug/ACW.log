@@ -1,0 +1,27 @@
+﻿  World.cpp
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(51,17): warning C4316: 'Pipe': object allocated on the heap may not be aligned 16
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(54,19): warning C4316: 'Blade': object allocated on the heap may not be aligned 16
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(83,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(145,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(150,50): warning C4244: '=': conversion from 'T' to 'int', possible loss of data
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(150,50): warning C4244:         with
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(150,50): warning C4244:         [
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(150,50): warning C4244:             T=float
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(150,50): warning C4244:         ]
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(151,50): warning C4244: '=': conversion from 'T' to 'int', possible loss of data
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(151,50): warning C4244:         with
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(151,50): warning C4244:         [
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(151,50): warning C4244:             T=float
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(151,50): warning C4244:         ]
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(152,50): warning C4244: '=': conversion from 'T' to 'int', possible loss of data
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(152,50): warning C4244:         with
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(152,50): warning C4244:         [
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(152,50): warning C4244:             T=float
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(152,50): warning C4244:         ]
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(168,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(202,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(228,26): warning C4316: 'Ball': object allocated on the heap may not be aligned 16
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(262,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(280,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\Saif\Desktop\sec\RotatoryWheel\ACW\Game\World.cpp(282,25): warning C4018: '<': signed/unsigned mismatch
+  ACW.vcxproj -> C:\Users\Saif\Desktop\sec\RotatoryWheel\Debug\ACW.exe
